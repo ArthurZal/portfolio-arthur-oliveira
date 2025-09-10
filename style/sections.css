@@ -94,3 +94,22 @@
 
     }
 }
+
+#services {
+    background-color: var(--gray-600);
+
+    &>div:first-of-type {
+        display: flex;
+        flex-direction: column;
+        gap: 56px;
+        max-width: 888px;
+        margin: auto;
+        padding-block: 88px;
+        text-align: center;
+
+    }
+
+    .grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
