@@ -7,7 +7,7 @@
 :root {
   --red: #e3646e;
   --purple: #bb72e9;
-  --blue: #0088ff;
+  --blue: #368ad3;
   --green: #82bc4f;
   --yellow: #eabd5f;
   --gray-100: #e2e4e9;
@@ -142,4 +142,5 @@ a {
 .grid-container {
   grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: auto auto;
+  max-width: 100%;
 }
